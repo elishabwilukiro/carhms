@@ -1,0 +1,154 @@
+.dashboard-shell {
+    display: flex;
+    min-height: 100vh;
+    background: #f8fafc;
+}
+
+.dashboard-sidebar {
+    width: 260px;
+    background: #172554;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 22px 15px;
+    flex-shrink: 0;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 10px 30px;
+}
+
+.sidebar-logo {
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    background: white;
+    color: #1d4ed8;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+}
+
+.sidebar-brand strong,
+.sidebar-brand small {
+    display: block;
+}
+
+.sidebar-brand small {
+    color: #bfdbfe;
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+.sidebar-heading {
+    display: block;
+    color: #93a9d1;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 12px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #dbeafe;
+    text-decoration: none;
+    padding: 13px 12px;
+    border-radius: 9px;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    color: white;
+    background: #294b87;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 10px;
+    color: #bfdbfe;
+    font-size: 12px;
+}
+
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.dashboard-header {
+    height: 75px;
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 30px;
+}
+
+.header-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #dbeafe;
+    color: #1d4ed8;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+}
+
+.user-details strong,
+.user-details small {
+    display: block;
+}
+
+.user-details strong {
+    font-size: 13px;
+}
+
+.user-details small {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.dashboard-content {
+    padding: 30px;
+}
+
+@media (max-width: 991px) {
+    .dashboard-sidebar {
+        width: 75px;
+        padding: 15px 8px;
+    }
+
+    .sidebar-brand strong,
+    .sidebar-brand small,
+    .sidebar-heading,
+    .sidebar-link span,
+    .sidebar-bottom span {
+        display: none;
+    }
+
+    .sidebar-link {
+        justify-content: center;
+    }
+
+    .dashboard-content {
+        padding: 18px;
+    }
+}
