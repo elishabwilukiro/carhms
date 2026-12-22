@@ -2,7 +2,7 @@
 - Project architecture and implementation
 - Laravel 11 + React + Vite + MySQL
 
-### Project Overview
+## Project Overview
 
 - We will develop a complete College Academics and Hostel Management System (CAHMS) using Laravel 11 as the backend API, React with Vite as the frontend, and MySQL 8 as the database.
 - The system will provide a centralized platform where administrators, teachers, students, hostel wardens, and cashiers have individual accounts, dashboards, permissions, and responsibilities.
@@ -39,7 +39,7 @@
 - Linux server, Nginx, PHP-FPM, MySQL, SSL, production builds, queues and backups.
 
 
-## Six primary user categories.
+## User Categories.
 1. Administrator
 - Full system access and management - Full access
 
@@ -58,7 +58,7 @@
 6. Other authorized staff
 - Registrar, librarian, accountant and other configurable roles
 
-## Academic Management:
+## Academic Management
 1. Academic year management.
 2. Semester management.
 3. Faculty management.
@@ -120,6 +120,7 @@
 - Warden management.
 
 ## Proposed Project Directory
+```text
 carhms/
 │
 ├── backend/
@@ -172,3 +173,4 @@ carhms/
 │   └── system-architecture.md
 │
 └── README.md
+```
